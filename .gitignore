@@ -1,0 +1,7 @@
+.env
+temp_jarvis_audio.mp3
+jarvis.log
+__pycache__/
+vosk_model/
+screenshots/
+workspace_files/
